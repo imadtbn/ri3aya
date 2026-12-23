@@ -259,6 +259,7 @@ def build():
     ET.register_namespace('',ns)
     sitemap=ET.fromstring((ROOT/'sitemap.xml').read_text())
     existing={e.find(f'{{{ns}}}loc').text:e for e in sitemap}
+    seo_dates = json.loads((ROOT/'content/seo/keywords.json').read_text(encoding='utf-8'))
     for p in [ROOT/'index.html', *sorted(page_paths)]:
         if p.suffix!='.html' or p.stem=='search' or p.parent.name=='articles' and p.stem not in articles:continue
         url=BASE+('' if p.name == 'index.html' else p.relative_to(ROOT).as_posix())
