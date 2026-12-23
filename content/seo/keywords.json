@@ -28,7 +28,8 @@
       ],
       "topic_ids": [],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/bath.html": {
       "intent": "guide informatif",
@@ -50,7 +51,8 @@
         "care"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/blog.html": {
       "intent": "information générale",
@@ -66,7 +68,8 @@
       ],
       "topic_ids": [],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/contact.html": {
       "intent": "information générale",
@@ -103,7 +106,8 @@
         "care"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/diapers.html": {
       "intent": "guide informatif",
@@ -125,7 +129,8 @@
         "care"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/digestive.html": {
       "intent": "guide informatif",
@@ -146,7 +151,8 @@
         "digestive"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/disclaimer.html": {
       "intent": "information générale",
@@ -182,7 +188,8 @@
         "diseases"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/editorial-policy.html": {
       "intent": "information générale",
@@ -214,7 +221,8 @@
       ],
       "topic_ids": [],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/growth.html": {
       "intent": "outil pratique",
@@ -235,7 +243,8 @@
         "growth"
       ],
       "age_scope": "range",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/nutrition.html": {
       "intent": "guide informatif",
@@ -256,7 +265,8 @@
         "nutrition"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/privacy.html": {
       "intent": "information générale",
@@ -287,7 +297,8 @@
       ],
       "topic_ids": [],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/sections.html": {
       "intent": "information générale",
@@ -302,7 +313,8 @@
       ],
       "topic_ids": [],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/sleep.html": {
       "intent": "guide informatif",
@@ -323,7 +335,8 @@
         "sleep"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/terms.html": {
       "intent": "information générale",
@@ -360,7 +373,8 @@
         "care"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/tools/routine.html": {
       "intent": "outil pratique",
@@ -383,7 +397,8 @@
         "care"
       ],
       "age_scope": "range",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/tools.html": {
       "intent": "information générale",
@@ -402,7 +417,8 @@
       ],
       "topic_ids": [],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     },
     "pages/vaccine.html": {
       "intent": "guide informatif",
@@ -423,7 +439,8 @@
         "vaccine"
       ],
       "age_scope": "general",
-      "list_item_policy": "inherit_parent_section"
+      "list_item_policy": "inherit_parent_section",
+      "updated_at": "2026-12-23"
     }
   },
   "sections": {
