@@ -28,6 +28,23 @@ for p in files:
     assert website['@id']==BASE+'#website' and website['publisher']['@id']==organization['@id']
     assert webpage['@id']==expected+'#webpage' and webpage['isPartOf']['@id']==website['@id']
     if p.stem != 'search': assert isinstance(webpage.get('keywords'),list) and webpage['keywords'], f'{p}: missing editorial keywords'
+    seo_map = json.loads((ROOT/'content/seo/keywords.json').read_text(encoding='utf-8'))
+    relative_path = p.relative_to(ROOT).as_posix()
+    excluded_language_pages = {'pages/contact.html', 'pages/disclaimer.html', 'pages/editorial-policy.html', 'pages/privacy.html', 'pages/terms.html', 'pages/search.html'}
+    seo_entry = seo_map.get('articles', {}).get(relative_path, {}) if p.parent.name == 'articles' else seo_map.get('pages', {}).get(relative_path, {})
+    if seo_entry and relative_path not in excluded_language_pages:
+        assert seo_entry['primary_fr'] in webpage.get('keywords', []), f'{p}: missing French WebPage keywords'
+        note = s.select_one('.seo-language-note [lang="fr"]')
+        assert note and note.get_text(' ', strip=True) == seo_entry['primary_fr'], f'{p}: missing visible French terminology'
+        if p.parent.name == 'articles':
+            for section_data in seo_entry.get('sections', []):
+                section = s.find(id=section_data['id'])
+                label = section.select_one('.seo-fr-term[lang="fr"]') if section else None
+                assert label and label.get_text(' ', strip=True) == section_data['primary_fr'], f'{p}: missing French section term {section_data["id"]}'
+        else:
+            for section_data in seo_map.get('sections', {}).get(relative_path, []):
+                labels = [h.select_one('.seo-fr-term[lang="fr"]') for h in s.select('main h2') if section_data['heading_ar'] in h.get_text(' ', strip=True)]
+                assert any(label and label.get_text(' ', strip=True) == section_data['primary_fr'] for label in labels), f'{p}: missing French section term {section_data["heading_ar"]}'
     crumbs=next((x for x in nodes if x['@type']=='BreadcrumbList'),None)
     if p.name!='index.html':
         assert crumbs and len(crumbs['itemListElement'])==len(s.select('.site-breadcrumb li'))

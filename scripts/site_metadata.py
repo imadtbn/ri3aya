@@ -48,7 +48,11 @@ def finish(source, path):
     seo_catalog = json.loads((ROOT/'content/seo/keywords.json').read_text(encoding='utf-8'))
     seo_entry = seo_catalog.get('pages', {}).get(relative_path, {})
     keywords = list(dict.fromkeys(page_record.get('keywords', [])))
-    if seo_entry:
+    excluded_language_pages = {
+        'pages/contact.html', 'pages/disclaimer.html', 'pages/editorial-policy.html',
+        'pages/privacy.html', 'pages/terms.html', 'pages/search.html'
+    }
+    if seo_entry and relative_path not in excluded_language_pages:
         keywords = list(dict.fromkeys([*keywords, seo_entry.get('primary_ar', ''), *seo_entry.get('secondary_ar', []), seo_entry.get('primary_fr', ''), *seo_entry.get('secondary_fr', [])]))
     if path.parent.name == 'articles':
         article_catalog = json.loads((ROOT/'content/articles/catalog.json').read_text(encoding='utf-8'))
@@ -61,10 +65,6 @@ def finish(source, path):
     # French search phrases are shown as concise, visible terminology aids,
     # never hidden text or repeated keyword lists. Section terms are attached
     # only to the matching authored heading; list items inherit that context.
-    excluded_language_pages = {
-        'pages/contact.html', 'pages/disclaimer.html', 'pages/editorial-policy.html',
-        'pages/privacy.html', 'pages/terms.html', 'pages/search.html'
-    }
     if seo_entry and seo_entry.get('primary_fr') and relative_path not in excluded_language_pages:
         from sync_layout import replace
         soup = BeautifulSoup(source, 'html.parser')
