@@ -61,7 +61,10 @@
         "صحة الطفل الرضيع",
         "baby care",
         "newborn care",
-        "soins du nourrisson"
+        "soins du nourrisson",
+        "conseils pour les parents",
+        "santé du bébé",
+        "développement du nourrisson"
       ]
     },
     "pages/bath.html": {
@@ -79,7 +82,10 @@
         "حمام المولود",
         "سلامة حمام الطفل",
         "baby bath safety",
-        "bain du bébé"
+        "bain du bébé",
+        "toilette du nourrisson",
+        "hygiène du bébé",
+        "sécurité pendant le bain"
       ]
     },
     "pages/blog.html": {
@@ -93,7 +99,8 @@
         "مقالات رعاية الرضع",
         "أدلة العناية بالطفل",
         "infant care articles",
-        "articles de soins pour bébé"
+        "articles de soins pour bébé",
+        "articles de puériculture"
       ]
     },
     "pages/contact.html": {
@@ -124,7 +131,10 @@
         "تهدئة الطفل",
         "أسباب بكاء حديث الولادة",
         "baby crying",
-        "pleurs du bébé"
+        "pleurs du bébé",
+        "apaiser les pleurs",
+        "bébé qui pleure",
+        "coliques du nourrisson"
       ]
     },
     "pages/diapers.html": {
@@ -142,7 +152,11 @@
         "طفح الحفاض",
         "تغيير حفاض الرضيع",
         "diaper care",
-        "soins des couches"
+        "soins des couches",
+        "change bébé",
+        "soins du siège",
+        "érythème fessier",
+        "couches pour bébé"
       ]
     },
     "pages/digestive.html": {
@@ -159,7 +173,10 @@
         "غازات الرضع",
         "الإمساك عند الرضع",
         "infant digestion",
-        "digestion du nourrisson"
+        "digestion du nourrisson",
+        "coliques bébé",
+        "gaz intestinaux bébé",
+        "constipation du nourrisson"
       ]
     },
     "pages/disclaimer.html": {
@@ -189,7 +206,10 @@
         "أعراض تستدعي الطبيب",
         "أمراض الأطفال الشائعة",
         "infant health",
-        "santé du nourrisson"
+        "santé du nourrisson",
+        "symptômes chez le bébé",
+        "fièvre du nourrisson",
+        "signes d'alerte bébé"
       ]
     },
     "pages/editorial-policy.html": {
@@ -218,7 +238,8 @@
         "أسئلة شائعة عن الرضع",
         "العناية بالطفل",
         "newborn care questions",
-        "questions soins bébé"
+        "questions soins bébé",
+        "questions fréquentes sur les nourrissons"
       ]
     },
     "pages/growth.html": {
@@ -236,7 +257,11 @@
         "طول الطفل",
         "متابعة نمو الأطفال",
         "infant growth",
-        "croissance du bébé"
+        "croissance du bébé",
+        "courbe de croissance bébé",
+        "suivi de croissance nourrisson",
+        "poids et taille bébé",
+        "périmètre crânien"
       ]
     },
     "pages/nutrition.html": {
@@ -253,7 +278,10 @@
         "الطعام التكميلي",
         "الرضاعة الطبيعية",
         "complementary feeding",
-        "alimentation du nourrisson"
+        "alimentation du nourrisson",
+        "diversification alimentaire bébé",
+        "allaitement maternel",
+        "repas bébé"
       ]
     },
     "pages/privacy.html": {
@@ -282,7 +310,8 @@
         "CDC",
         "WHO",
         "NHS",
-        "infant health resources"
+        "infant health resources",
+        "sources fiables en santé infantile"
       ]
     },
     "pages/sections.html": {
@@ -295,7 +324,8 @@
       "keywords": [
         "أقسام رعاية الرضع",
         "أدلة النوم والتغذية والنمو",
-        "baby care guides"
+        "baby care guides",
+        "rubriques de soins du nourrisson"
       ]
     },
     "pages/sleep.html": {
@@ -312,7 +342,11 @@
         "وضعية نوم الطفل",
         "سرير الرضيع",
         "safe infant sleep",
-        "sommeil sécuritaire bébé"
+        "sommeil sécuritaire bébé",
+        "sommeil du bébé",
+        "sommeil sécurisé bébé",
+        "position de sommeil nourrisson",
+        "sécurité du sommeil"
       ]
     },
     "pages/terms.html": {
@@ -342,7 +376,11 @@
         "نصائح يومية للأمهات",
         "العناية اليومية بالرضيع",
         "baby care tips",
-        "conseils bébé"
+        "conseils bébé",
+        "conseils pour jeunes parents",
+        "soins quotidiens bébé",
+        "sécurité du nourrisson",
+        "bien-être des parents"
       ]
     },
     "pages/tools/routine.html": {
@@ -361,7 +399,10 @@
         "جدول نوم الطفل",
         "تنظيم الرضاعة والنوم",
         "baby routine planner",
-        "routine bébé"
+        "routine bébé",
+        "planning quotidien bébé",
+        "rythme de sommeil bébé",
+        "suivi des repas bébé"
       ]
     },
     "pages/tools.html": {
@@ -376,7 +417,11 @@
         "حاسبات نمو الطفل",
         "أدوات رعاية الطفل",
         "baby care tools",
-        "outils bébé"
+        "outils bébé",
+        "outils de suivi bébé",
+        "calculateur de croissance bébé",
+        "outils pour parents",
+        "suivi du nourrisson"
       ]
     },
     "pages/vaccine.html": {
@@ -393,7 +438,10 @@
         "تلقيح الرضع",
         "تطعيمات الطفل",
         "Algeria infant vaccination schedule",
-        "vaccination bébé Algérie"
+        "vaccination bébé Algérie",
+        "calendrier vaccinal algérien",
+        "vaccins du nourrisson",
+        "rappel de vaccination"
       ]
     }
   }

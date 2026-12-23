@@ -75,7 +75,10 @@
         "سرير",
         "قيلولة",
         "ظهر",
-        "وسادة"
+        "وسادة",
+        "sommeil sécurisé bébé",
+        "lit de bébé sécurisé",
+        "coucher bébé sur le dos"
       ],
       "takeaway": "على الظهر، على سطح ثابت ومستوٍ، وفي سرير خالٍ من الأشياء اللينة.",
       "sections": [
@@ -86,7 +89,8 @@
           "items": [],
           "sources": [
             "cdc-sleep"
-          ]
+          ],
+          "seo_fr": "position de sommeil bébé"
         },
         {
           "id": "bed",
@@ -99,7 +103,8 @@
           ],
           "sources": [
             "cdc-sleep"
-          ]
+          ],
+          "seo_fr": "préparer un lit sécurisé pour bébé"
         },
         {
           "id": "room",
@@ -108,7 +113,8 @@
           "items": [],
           "sources": [
             "cdc-sleep"
-          ]
+          ],
+          "seo_fr": "partage de chambre bébé"
         }
       ],
       "help": {
@@ -133,6 +139,14 @@
         "credentials": null,
         "date": null,
         "evidence": null
+      },
+      "seo_fr": {
+        "primary": "sommeil sécurisé bébé",
+        "secondary": [
+          "sommeil sécurisé bébé",
+          "lit de bébé sécurisé",
+          "coucher bébé sur le dos"
+        ]
       }
     },
     {
@@ -152,7 +166,10 @@
         "طعام",
         "صلب",
         "ستة أشهر",
-        "فطام"
+        "فطام",
+        "premiers aliments bébé",
+        "diversification alimentaire à 6 mois",
+        "sécurité alimentaire bébé"
       ],
       "takeaway": "ابدئي حول 6 أشهر مع علامات الاستعداد، وبكميات صغيرة دون إجبار الطفل.",
       "sections": [
@@ -168,7 +185,8 @@
           "sources": [
             "who-feeding",
             "nhs-feeding"
-          ]
+          ],
+          "seo_fr": "signes de préparation à la diversification"
         },
         {
           "id": "start",
@@ -181,7 +199,8 @@
           ],
           "sources": [
             "nhs-feeding"
-          ]
+          ],
+          "seo_fr": "débuter les repas de bébé"
         },
         {
           "id": "safety",
@@ -190,7 +209,8 @@
           "items": [],
           "sources": [
             "nhs-feeding"
-          ]
+          ],
+          "seo_fr": "sécurité alimentaire bébé"
         }
       ],
       "help": {
@@ -215,6 +235,14 @@
         "credentials": null,
         "date": null,
         "evidence": null
+      },
+      "seo_fr": {
+        "primary": "premiers aliments bébé",
+        "secondary": [
+          "premiers aliments bébé",
+          "diversification alimentaire à 6 mois",
+          "sécurité alimentaire bébé"
+        ]
       }
     },
     {
@@ -233,7 +261,10 @@
         "استحمام",
         "حمام",
         "ماء",
-        "نظافة"
+        "نظافة",
+        "donner le bain à bébé",
+        "toilette du nouveau-né",
+        "sécurité du bain bébé"
       ],
       "takeaway": "جهّزي كل شيء أولًا، ولا تتركي الرضيع وحده في الماء ولو للحظة.",
       "sections": [
@@ -247,7 +278,8 @@
           ],
           "sources": [
             "nhs-bath"
-          ]
+          ],
+          "seo_fr": "préparer le bain du bébé"
         },
         {
           "id": "hold",
@@ -256,7 +288,8 @@
           "items": [],
           "sources": [
             "nhs-bath"
-          ]
+          ],
+          "seo_fr": "tenir bébé en sécurité pendant le bain"
         },
         {
           "id": "finish",
@@ -265,7 +298,8 @@
           "items": [],
           "sources": [
             "nhs-bath"
-          ]
+          ],
+          "seo_fr": "soins après le bain"
         }
       ],
       "help": {
@@ -292,6 +326,14 @@
         "credentials": null,
         "date": null,
         "evidence": null
+      },
+      "seo_fr": {
+        "primary": "donner le bain à bébé",
+        "secondary": [
+          "donner le bain à bébé",
+          "toilette du nouveau-né",
+          "sécurité du bain bébé"
+        ]
       }
     },
     {
@@ -311,7 +353,10 @@
         "حفاضات",
         "طفح",
         "جلد",
-        "تغيير"
+        "تغيير",
+        "soins du change bébé",
+        "prévenir l'érythème fessier",
+        "hygiène du siège bébé"
       ],
       "takeaway": "غيّري الحفاض المتسخ سريعًا، ونظفي الجلد برفق واتركيه جافًا.",
       "sections": [
@@ -326,7 +371,8 @@
           ],
           "sources": [
             "nhs-diaper"
-          ]
+          ],
+          "seo_fr": "changer la couche de bébé"
         },
         {
           "id": "avoid",
@@ -335,7 +381,8 @@
           "items": [],
           "sources": [
             "nhs-diaper"
-          ]
+          ],
+          "seo_fr": "prévenir l'érythème fessier"
         }
       ],
       "help": {
@@ -362,6 +409,14 @@
         "credentials": null,
         "date": null,
         "evidence": null
+      },
+      "seo_fr": {
+        "primary": "soins du change bébé",
+        "secondary": [
+          "soins du change bébé",
+          "prévenir l'érythème fessier",
+          "hygiène du siège bébé"
+        ]
       }
     },
     {
@@ -381,7 +436,10 @@
         "تهدئة",
         "رضيع",
         "مغص",
-        "مساعدة"
+        "مساعدة",
+        "calmer les pleurs du bébé",
+        "apaiser un nourrisson",
+        "pleurs inconsolables bébé"
       ],
       "takeaway": "حاولي التهدئة بلطف، واطلبي الدعم عند الإرهاق؛ لا تهزي الرضيع بعنف أبدًا.",
       "sections": [
@@ -392,7 +450,8 @@
           "items": [],
           "sources": [
             "nhs-crying"
-          ]
+          ],
+          "seo_fr": "apaiser les pleurs du bébé"
         },
         {
           "id": "support",
@@ -401,7 +460,8 @@
           "items": [],
           "sources": [
             "nhs-crying"
-          ]
+          ],
+          "seo_fr": "soutien des parents épuisés"
         },
         {
           "id": "record",
@@ -410,7 +470,8 @@
           "items": [],
           "sources": [
             "nhs-crying"
-          ]
+          ],
+          "seo_fr": "suivi des pleurs du nourrisson"
         }
       ],
       "help": {
@@ -437,6 +498,14 @@
         "credentials": null,
         "date": null,
         "evidence": null
+      },
+      "seo_fr": {
+        "primary": "calmer les pleurs du bébé",
+        "secondary": [
+          "calmer les pleurs du bébé",
+          "apaiser un nourrisson",
+          "pleurs inconsolables bébé"
+        ]
       }
     }
   ],
