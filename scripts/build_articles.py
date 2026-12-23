@@ -267,7 +267,6 @@ def build():
             entry=ET.SubElement(sitemap,f'{{{ns}}}url');ET.SubElement(entry,f'{{{ns}}}loc').text=url
         last=entry.find(f'{{{ns}}}lastmod')
         if last is None:last=ET.SubElement(entry,f'{{{ns}}}lastmod')
-        seo_dates = json.loads((ROOT/'content/seo/keywords.json').read_text(encoding='utf-8'))
         page_date = seo_dates.get('pages', {}).get(p.relative_to(ROOT).as_posix(), {}).get('updated_at', data['updated_at'])
         last.text = articles[p.stem]['updated_at'] if p.parent.name == 'articles' else max(page_date, last.text or page_date)
     for url,entry in existing.items():

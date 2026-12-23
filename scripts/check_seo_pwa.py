@@ -64,6 +64,18 @@ for p in files:
     if p.stem=='search':assert s.find('meta',attrs={'name':'robots'})['content']=='noindex, follow'
 urls=[x.text for x in ET.parse(ROOT/'sitemap.xml').findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert len(urls)==len(set(urls))
+sitemap_root=ET.parse(ROOT/'sitemap.xml').getroot()
+sitemap_dates={entry.find('{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text:entry.find('{http://www.sitemaps.org/schemas/sitemap/0.9}lastmod').text for entry in sitemap_root}
+seo_dates=json.loads((ROOT/'content/seo/keywords.json').read_text(encoding='utf-8'))
+for relative_path, record in seo_dates.get('pages', {}).items():
+    if record.get('updated_at'):
+        url=BASE if relative_path=='index.html' else BASE+relative_path
+        assert sitemap_dates.get(url)==record['updated_at'], f'{relative_path}: sitemap lastmod is stale'
+article_dates=json.loads((ROOT/'content/articles/catalog.json').read_text(encoding='utf-8'))
+for article in article_dates['articles']:
+    if article['publication_status']=='published':
+        url=BASE+f"pages/articles/{article['slug']}.html"
+        assert sitemap_dates.get(url)==article['updated_at'], f"{article['slug']}: article sitemap lastmod is stale"
 assert set(urls)=={BASE if p.name=='index.html' else BASE+p.relative_to(ROOT).as_posix() for p in files if p.stem!='search'}
 m=json.loads((ROOT/'manifest.json').read_text());assert m['scope']=='./' and m['id']=='./' and m['dir']=='rtl'
 for icon in m['icons']:assert (ROOT/icon['src']).exists()
