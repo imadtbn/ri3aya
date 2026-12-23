@@ -79,7 +79,7 @@ def finish(source, path):
                 heading = section.find('h2') if section else None
                 if heading and section_data.get('primary_fr') and not heading.select_one('.seo-fr-term'):
                     label = '<span class="seo-fr-term" lang="fr" dir="ltr">' + html.escape(section_data['primary_fr']) + '</span>'
-                    source = replace(source, heading, str(heading) + label)
+                    source = replace(source, heading, str(heading).replace('</h2>', label + '</h2>'))
                     soup = BeautifulSoup(source, 'html.parser')
         else:
             section_terms = {item['heading_ar']: item['primary_fr'] for item in seo_catalog.get('sections', {}).get(relative_path, [])}
