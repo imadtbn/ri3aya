@@ -88,7 +88,7 @@ def finish(source, path):
                 term = section_terms.get(heading_text)
                 if term and not heading.select_one('.seo-fr-term'):
                     label = '<span class="seo-fr-term" lang="fr" dir="ltr">' + html.escape(term) + '</span>'
-                    source = replace(source, heading, str(heading) + label)
+                    source = replace(source, heading, str(heading).replace('</h2>', label + '</h2>'))
                     soup = BeautifulSoup(source, 'html.parser')
     webpage = { '@type':'WebPage', '@id':canonical+'#webpage', 'url':canonical, 'name':title, 'description':description, 'inLanguage':'ar', 'isPartOf':{'@id':BASE+'#website'} }
     if keywords:
