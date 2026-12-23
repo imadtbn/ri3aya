@@ -38,8 +38,12 @@ jobs:
         run: python scripts/sync_layout.py
       - name: Generate article pages, search index and sitemap
         run: python scripts/build_articles.py
-      - name: Verify deterministic generated pages
+      - name: Diagnose and verify deterministic generated pages
         run: |
+          git diff -- pages/articles/ > /tmp/article-build.diff
+          python scripts/sync_layout.py
+          git diff -- pages/articles/ > /tmp/article-layout.diff
+          diff -u /tmp/article-build.diff /tmp/article-layout.diff || true
           python scripts/sync_layout.py --check
           python scripts/build_articles.py --check
       - name: Rebuild and verify PWA cache snapshot
