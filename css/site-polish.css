@@ -682,3 +682,30 @@ body.sections-page .sections-grid h2 { font-size: 1.25rem; }
     }
     body.site-shell.menu-open { overflow-x: hidden; overflow-y: auto; }
 }
+
+
+/* Visible French terminology supports bilingual discovery without hidden text. */
+.seo-language-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .35rem .55rem;
+    margin: .55rem 0 0;
+    color: var(--care-muted, #52636b);
+    font-size: .82rem;
+    line-height: 1.6;
+}
+.seo-language-note [lang="fr"],
+.seo-fr-term {
+    direction: ltr;
+    unicode-bidi: isolate;
+    font-weight: 500;
+}
+.seo-fr-term {
+    display: block;
+    margin-top: .22rem;
+    color: var(--care-muted, #52636b);
+    font-size: .72em;
+    line-height: 1.45;
+    font-weight: 500;
+}
