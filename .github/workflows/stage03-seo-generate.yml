@@ -1,0 +1,61 @@
+name: Generate multilingual SEO pages
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - '.github/workflows/stage03-seo-generate.yml'
+      - 'content/seo/keywords.json'
+      - 'content/search/catalog.json'
+      - 'content/articles/catalog.json'
+      - 'scripts/site_metadata.py'
+      - 'scripts/build_articles.py'
+      - 'scripts/sync_layout.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  generate:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the working branch
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install generator dependency
+        run: python -m pip install beautifulsoup4
+      - name: Generate shared layout and multilingual metadata
+        run: python scripts/sync_layout.py
+      - name: Generate article pages, search index and sitemap
+        run: python scripts/build_articles.py
+      - name: Verify deterministic generated pages
+        run: |
+          python scripts/sync_layout.py --check
+          python scripts/build_articles.py --check
+      - name: Rebuild and verify PWA cache snapshot
+        run: |
+          python scripts/build_pwa.py
+          python scripts/build_pwa.py --check
+      - name: Commit generated outputs to the same branch
+        env:
+          TARGET_BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html pages/ search/index.json sitemap.xml pwa/config.js
+          if ! git diff --cached --quiet; then
+            git commit -m "build(seo): generate multilingual page metadata"
+            git push origin "HEAD:${TARGET_BRANCH}"
+          else
+            echo "Generated SEO outputs are already up to date."
+          fi
