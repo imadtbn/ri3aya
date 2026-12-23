@@ -13,6 +13,9 @@ assert.ok(urls({ q: 'النَّوْم' }).includes('pages/articles/safe-sleep.ht
 assert.ok(urls({ q: 'الطعام التكميلي' }).includes('pages/articles/first-foods.html'));
 assert.ok(urls({ q: 'تطعيم' }).includes('pages/vaccine.html'));
 assert.ok(urls({ q: 'حفاظات' }).includes('pages/articles/diaper-care.html'));
+assert.ok(urls({ q: 'sommeil du bébé' }).includes('pages/sleep.html'), 'French sleep terminology must find the sleep guide');
+assert.ok(urls({ q: 'diversification alimentaire' }).includes('pages/nutrition.html'), 'French feeding terminology must find the nutrition guide');
+assert.ok(urls({ q: 'calendrier vaccinal' }).includes('pages/vaccine.html'), 'French vaccination terminology must find the Algerian schedule');
 assert.ok(!urls({ age: '0' }).includes('pages/articles/first-foods.html'));
 assert.ok(urls({ age: '6', topic: 'nutrition', type: 'article' }).includes('pages/articles/first-foods.html'));
 assert.ok(!urls({ age: '0' }).includes('pages/nutrition.html'), 'Unspecified age must not masquerade as infant suitability');

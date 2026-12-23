@@ -45,12 +45,51 @@ def finish(source, path):
     relative_path = path.relative_to(ROOT).as_posix()
     discovery = json.loads((ROOT/'content/search/catalog.json').read_text(encoding='utf-8'))
     page_record = discovery.get('pages', {}).get(relative_path, {})
+    seo_catalog = json.loads((ROOT/'content/seo/keywords.json').read_text(encoding='utf-8'))
+    seo_entry = seo_catalog.get('pages', {}).get(relative_path, {})
     keywords = list(dict.fromkeys(page_record.get('keywords', [])))
+    excluded_language_pages = {
+        'pages/contact.html', 'pages/disclaimer.html', 'pages/editorial-policy.html',
+        'pages/privacy.html', 'pages/terms.html', 'pages/search.html'
+    }
+    if seo_entry and relative_path not in excluded_language_pages:
+        keywords = list(dict.fromkeys([*keywords, seo_entry.get('primary_ar', ''), *seo_entry.get('secondary_ar', []), seo_entry.get('primary_fr', ''), *seo_entry.get('secondary_fr', [])]))
     if path.parent.name == 'articles':
         article_catalog = json.loads((ROOT/'content/articles/catalog.json').read_text(encoding='utf-8'))
         article_record = next((item for item in article_catalog['articles'] if item['slug'] == path.stem and item['publication_status'] == 'published'), None)
+        seo_entry = seo_catalog.get('articles', {}).get(relative_path, {})
         if article_record:
-            keywords = list(dict.fromkeys(article_record.get('keywords', [])))
+            keywords = list(dict.fromkeys([*article_record.get('keywords', []), seo_entry.get('primary_fr', ''), *seo_entry.get('secondary_fr', [])]))
+    keywords = [keyword for keyword in keywords if keyword]
+
+    # French search phrases are shown as concise, visible terminology aids,
+    # never hidden text or repeated keyword lists. Section terms are attached
+    # only to the matching authored heading; list items inherit that context.
+    if seo_entry and seo_entry.get('primary_fr') and relative_path not in excluded_language_pages:
+        from sync_layout import replace
+        soup = BeautifulSoup(source, 'html.parser')
+        hero_paragraph = soup.select_one('.site-hero p')
+        if hero_paragraph and not soup.select_one('.seo-language-note'):
+            note = '<p class="seo-language-note"><span>المصطلح الفرنسي المرتبط:</span> <span lang="fr" dir="ltr">' + html.escape(seo_entry['primary_fr']) + '</span></p>'
+            source = replace(source, hero_paragraph, str(hero_paragraph) + note)
+        soup = BeautifulSoup(source, 'html.parser')
+        if path.parent.name == 'articles':
+            for section_data in reversed(seo_entry.get('sections', [])):
+                section = soup.find('section', id=section_data.get('id'))
+                heading = section.find('h2') if section else None
+                if heading and section_data.get('primary_fr') and not heading.select_one('.seo-fr-term'):
+                    label = '<span class="seo-fr-term" lang="fr" dir="ltr">' + html.escape(section_data['primary_fr']) + '</span>'
+                    source = replace(source, heading, str(heading).replace('</h2>', label + '</h2>'))
+                    soup = BeautifulSoup(source, 'html.parser')
+        else:
+            section_terms = {item['heading_ar']: item['primary_fr'] for item in seo_catalog.get('sections', {}).get(relative_path, [])}
+            for heading in reversed(soup.select('main h2')):
+                heading_text = heading.get_text(' ', strip=True)
+                term = section_terms.get(heading_text)
+                if term and not heading.select_one('.seo-fr-term'):
+                    label = '<span class="seo-fr-term" lang="fr" dir="ltr">' + html.escape(term) + '</span>'
+                    source = replace(source, heading, str(heading).replace('</h2>', label + '</h2>'))
+                    soup = BeautifulSoup(source, 'html.parser')
     webpage = { '@type':'WebPage', '@id':canonical+'#webpage', 'url':canonical, 'name':title, 'description':description, 'inLanguage':'ar', 'isPartOf':{'@id':BASE+'#website'} }
     if keywords:
         webpage['keywords'] = keywords

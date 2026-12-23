@@ -259,6 +259,7 @@ def build():
     ET.register_namespace('',ns)
     sitemap=ET.fromstring((ROOT/'sitemap.xml').read_text())
     existing={e.find(f'{{{ns}}}loc').text:e for e in sitemap}
+    seo_dates = json.loads((ROOT/'content/seo/keywords.json').read_text(encoding='utf-8'))
     for p in [ROOT/'index.html', *sorted(page_paths)]:
         if p.suffix!='.html' or p.stem=='search' or p.parent.name=='articles' and p.stem not in articles:continue
         url=BASE+('' if p.name == 'index.html' else p.relative_to(ROOT).as_posix())
@@ -267,7 +268,8 @@ def build():
             entry=ET.SubElement(sitemap,f'{{{ns}}}url');ET.SubElement(entry,f'{{{ns}}}loc').text=url
         last=entry.find(f'{{{ns}}}lastmod')
         if last is None:last=ET.SubElement(entry,f'{{{ns}}}lastmod')
-        last.text = articles[p.stem]['updated_at'] if p.parent.name == 'articles' else max(data['updated_at'], last.text or data['updated_at'])
+        page_date = seo_dates.get('pages', {}).get(p.relative_to(ROOT).as_posix(), {}).get('updated_at', data['updated_at'])
+        last.text = articles[p.stem]['updated_at'] if p.parent.name == 'articles' else max(page_date, last.text or page_date)
     for url,entry in existing.items():
         if url.endswith('/pages/search.html'):
             sitemap.remove(entry); continue
