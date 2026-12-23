@@ -1,0 +1,1127 @@
+{
+  "schema_version": "1.0.0",
+  "language_strategy": {
+    "primary": "ar",
+    "supporting": [
+      "fr",
+      "en"
+    ],
+    "note": "Les expressions françaises sont des cibles تحريرية داعمة. لا تُضاف إلى الصفحة كقائمة مخفية؛ تستخدم فقط عندما يطابقها نص مرئي مفيد. لا تُعامل meta keywords كعامل ترتيب."
+  },
+  "market": "DZ",
+  "source_catalog": "content/search/catalog.json",
+  "pages": {
+    "index.html": {
+      "intent": "information générale",
+      "primary_ar": "رعاية الرضع",
+      "secondary_ar": [
+        "العناية بحديثي الولادة",
+        "صحة الطفل الرضيع",
+        "baby care"
+      ],
+      "primary_fr": "soins du nourrisson",
+      "secondary_fr": [
+        "soins du nourrisson",
+        "conseils pour les parents",
+        "santé du bébé",
+        "développement du nourrisson"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/bath.html": {
+      "intent": "guide informatif",
+      "primary_ar": "استحمام الرضيع",
+      "secondary_ar": [
+        "حمام المولود",
+        "سلامة حمام الطفل",
+        "baby bath safety"
+      ],
+      "primary_fr": "bain du bébé",
+      "secondary_fr": [
+        "bain du bébé",
+        "toilette du nourrisson",
+        "hygiène du bébé",
+        "sécurité pendant le bain"
+      ],
+      "topic_ids": [
+        "bath",
+        "care"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/blog.html": {
+      "intent": "information générale",
+      "primary_ar": "مقالات رعاية الرضع",
+      "secondary_ar": [
+        "أدلة العناية بالطفل",
+        "infant care articles",
+        "articles de soins pour bébé"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/contact.html": {
+      "intent": "information générale",
+      "primary_ar": "التواصل مع الموقع",
+      "secondary_ar": [
+        "ملاحظات الموقع",
+        "contact website"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/crying.html": {
+      "intent": "guide informatif",
+      "primary_ar": "بكاء الرضيع",
+      "secondary_ar": [
+        "تهدئة الطفل",
+        "أسباب بكاء حديث الولادة",
+        "baby crying"
+      ],
+      "primary_fr": "pleurs du bébé",
+      "secondary_fr": [
+        "pleurs du bébé",
+        "apaiser les pleurs",
+        "bébé qui pleure",
+        "coliques du nourrisson"
+      ],
+      "topic_ids": [
+        "crying",
+        "care"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/diapers.html": {
+      "intent": "guide informatif",
+      "primary_ar": "العناية بالحفاض",
+      "secondary_ar": [
+        "طفح الحفاض",
+        "تغيير حفاض الرضيع",
+        "diaper care"
+      ],
+      "primary_fr": "change bébé",
+      "secondary_fr": [
+        "change bébé",
+        "soins du siège",
+        "érythème fessier",
+        "couches pour bébé"
+      ],
+      "topic_ids": [
+        "diapers",
+        "care"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/digestive.html": {
+      "intent": "guide informatif",
+      "primary_ar": "مغص الرضيع",
+      "secondary_ar": [
+        "غازات الرضع",
+        "الإمساك عند الرضع",
+        "infant digestion"
+      ],
+      "primary_fr": "digestion du nourrisson",
+      "secondary_fr": [
+        "digestion du nourrisson",
+        "coliques bébé",
+        "gaz intestinaux bébé",
+        "constipation du nourrisson"
+      ],
+      "topic_ids": [
+        "digestive"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/disclaimer.html": {
+      "intent": "information générale",
+      "primary_ar": "إخلاء المسؤولية",
+      "secondary_ar": [
+        "حدود المحتوى الصحي",
+        "health information disclaimer"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/diseases.html": {
+      "intent": "guide informatif",
+      "primary_ar": "صحة الرضيع",
+      "secondary_ar": [
+        "أعراض تستدعي الطبيب",
+        "أمراض الأطفال الشائعة",
+        "infant health"
+      ],
+      "primary_fr": "santé du nourrisson",
+      "secondary_fr": [
+        "santé du nourrisson",
+        "symptômes chez le bébé",
+        "fièvre du nourrisson",
+        "signes d'alerte bébé"
+      ],
+      "topic_ids": [
+        "diseases"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/editorial-policy.html": {
+      "intent": "information générale",
+      "primary_ar": "سياسة التحرير",
+      "secondary_ar": [
+        "مراجعة المصادر",
+        "المراجعة الطبية للمقالات",
+        "editorial policy"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/faq.html": {
+      "intent": "information générale",
+      "primary_ar": "أسئلة شائعة عن الرضع",
+      "secondary_ar": [
+        "العناية بالطفل",
+        "newborn care questions",
+        "questions soins bébé"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/growth.html": {
+      "intent": "outil pratique",
+      "primary_ar": "نمو الرضيع",
+      "secondary_ar": [
+        "وزن الطفل",
+        "طول الطفل",
+        "متابعة نمو الأطفال"
+      ],
+      "primary_fr": "courbe de croissance bébé",
+      "secondary_fr": [
+        "courbe de croissance bébé",
+        "suivi de croissance nourrisson",
+        "poids et taille bébé",
+        "périmètre crânien"
+      ],
+      "topic_ids": [
+        "growth"
+      ],
+      "age_scope": "range",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/nutrition.html": {
+      "intent": "guide informatif",
+      "primary_ar": "تغذية الرضع",
+      "secondary_ar": [
+        "الطعام التكميلي",
+        "الرضاعة الطبيعية",
+        "complementary feeding"
+      ],
+      "primary_fr": "alimentation du nourrisson",
+      "secondary_fr": [
+        "alimentation du nourrisson",
+        "diversification alimentaire bébé",
+        "allaitement maternel",
+        "repas bébé"
+      ],
+      "topic_ids": [
+        "nutrition"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/privacy.html": {
+      "intent": "information générale",
+      "primary_ar": "سياسة الخصوصية",
+      "secondary_ar": [
+        "خصوصية بيانات الموقع",
+        "privacy policy"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/resources.html": {
+      "intent": "information générale",
+      "primary_ar": "مصادر صحة الطفل",
+      "secondary_ar": [
+        "منظمة الصحة العالمية",
+        "CDC",
+        "WHO"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/sections.html": {
+      "intent": "information générale",
+      "primary_ar": "أقسام رعاية الرضع",
+      "secondary_ar": [
+        "أدلة النوم والتغذية والنمو",
+        "baby care guides"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/sleep.html": {
+      "intent": "guide informatif",
+      "primary_ar": "النوم الآمن للرضيع",
+      "secondary_ar": [
+        "وضعية نوم الطفل",
+        "سرير الرضيع",
+        "safe infant sleep"
+      ],
+      "primary_fr": "sommeil du bébé",
+      "secondary_fr": [
+        "sommeil du bébé",
+        "sommeil sécurisé bébé",
+        "position de sommeil nourrisson",
+        "sécurité du sommeil"
+      ],
+      "topic_ids": [
+        "sleep"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/terms.html": {
+      "intent": "information générale",
+      "primary_ar": "شروط الاستخدام",
+      "secondary_ar": [
+        "شروط استخدام الموقع",
+        "website terms of use"
+      ],
+      "primary_fr": "soins du bébé",
+      "secondary_fr": [
+        "soins du bébé",
+        "hygiène du nourrisson",
+        "bien-être du bébé"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/tips.html": {
+      "intent": "guide informatif",
+      "primary_ar": "نصائح يومية للأمهات",
+      "secondary_ar": [
+        "العناية اليومية بالرضيع",
+        "baby care tips",
+        "conseils bébé"
+      ],
+      "primary_fr": "conseils pour jeunes parents",
+      "secondary_fr": [
+        "conseils pour jeunes parents",
+        "soins quotidiens bébé",
+        "sécurité du nourrisson",
+        "bien-être des parents"
+      ],
+      "topic_ids": [
+        "tips",
+        "care"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/tools/routine.html": {
+      "intent": "outil pratique",
+      "primary_ar": "روتين الرضيع اليومي",
+      "secondary_ar": [
+        "جدول نوم الطفل",
+        "تنظيم الرضاعة والنوم",
+        "baby routine planner"
+      ],
+      "primary_fr": "routine bébé",
+      "secondary_fr": [
+        "routine bébé",
+        "planning quotidien bébé",
+        "rythme de sommeil bébé",
+        "suivi des repas bébé"
+      ],
+      "topic_ids": [
+        "sleep",
+        "nutrition",
+        "care"
+      ],
+      "age_scope": "range",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/tools.html": {
+      "intent": "information générale",
+      "primary_ar": "أدوات متابعة الرضع",
+      "secondary_ar": [
+        "حاسبات نمو الطفل",
+        "أدوات رعاية الطفل",
+        "baby care tools"
+      ],
+      "primary_fr": "outils de suivi bébé",
+      "secondary_fr": [
+        "outils de suivi bébé",
+        "calculateur de croissance bébé",
+        "outils pour parents",
+        "suivi du nourrisson"
+      ],
+      "topic_ids": [],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    },
+    "pages/vaccine.html": {
+      "intent": "guide informatif",
+      "primary_ar": "جدول التلقيح في الجزائر",
+      "secondary_ar": [
+        "تلقيح الرضع",
+        "تطعيمات الطفل",
+        "Algeria infant vaccination schedule"
+      ],
+      "primary_fr": "vaccination bébé Algérie",
+      "secondary_fr": [
+        "vaccination bébé Algérie",
+        "calendrier vaccinal algérien",
+        "vaccins du nourrisson",
+        "rappel de vaccination"
+      ],
+      "topic_ids": [
+        "vaccine"
+      ],
+      "age_scope": "general",
+      "list_item_policy": "inherit_parent_section"
+    }
+  },
+  "sections": {
+    "pages/sleep.html": [
+      {
+        "heading_ar": "النوم على الظهر",
+        "primary_fr": "position de sommeil bébé",
+        "secondary_fr": [
+          "sommeil du bébé",
+          "sommeil sécurisé bébé",
+          "coucher bébé sur le dos"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "سطح ثابت ومستو",
+        "primary_fr": "matelas ferme et plat bébé",
+        "secondary_fr": [
+          "sommeil du bébé",
+          "sommeil sécurisé bébé",
+          "coucher bébé sur le dos"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "سرير خالٍ من الأشياء",
+        "primary_fr": "lit bébé sans objets mous",
+        "secondary_fr": [
+          "sommeil du bébé",
+          "sommeil sécurisé bébé",
+          "coucher bébé sur le dos"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "مشاركة الغرفة",
+        "primary_fr": "partage de chambre avec bébé",
+        "secondary_fr": [
+          "sommeil du bébé",
+          "sommeil sécurisé bébé",
+          "coucher bébé sur le dos"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "درجة حرارة مناسبة",
+        "primary_fr": "température de la chambre bébé",
+        "secondary_fr": [
+          "sommeil du bébé",
+          "sommeil sécurisé bébé",
+          "coucher bébé sur le dos"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "روتين النوم المهدئ",
+        "primary_fr": "routine de sommeil bébé",
+        "secondary_fr": [
+          "sommeil du bébé",
+          "sommeil sécurisé bébé",
+          "coucher bébé sur le dos"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/nutrition.html": [
+      {
+        "heading_ar": "علامات استعداد الطفل للطعام الصلب",
+        "primary_fr": "signes de préparation à la diversification alimentaire",
+        "secondary_fr": [
+          "alimentation du nourrisson",
+          "diversification alimentaire bébé",
+          "premiers aliments bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "تحضير أول وجبة لطفلك",
+        "primary_fr": "préparer le premier repas de bébé",
+        "secondary_fr": [
+          "alimentation du nourrisson",
+          "diversification alimentaire bébé",
+          "premiers aliments bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "جدول الأطعمة المناسبة لكل عمر",
+        "primary_fr": "aliments adaptés à l'âge du bébé",
+        "secondary_fr": [
+          "alimentation du nourrisson",
+          "diversification alimentaire bébé",
+          "premiers aliments bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "الأطعمة الممنوعة في السنة الأولى",
+        "primary_fr": "aliments à éviter avant un an",
+        "secondary_fr": [
+          "alimentation du nourrisson",
+          "diversification alimentaire bébé",
+          "premiers aliments bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "علامات الجوع",
+        "primary_fr": "signes de faim bébé",
+        "secondary_fr": [
+          "alimentation du nourrisson",
+          "diversification alimentaire bébé",
+          "premiers aliments bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "علامات الشبع",
+        "primary_fr": "signes de satiété bébé",
+        "secondary_fr": [
+          "alimentation du nourrisson",
+          "diversification alimentaire bébé",
+          "premiers aliments bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/crying.html": [
+      {
+        "heading_ar": "أنواع البكاء وكيفية تمييزها",
+        "primary_fr": "types de pleurs du bébé",
+        "secondary_fr": [
+          "pleurs du bébé",
+          "apaiser les pleurs",
+          "calmer un nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "خريطة فحص سريع لسبب البكاء",
+        "primary_fr": "comprendre les pleurs du nourrisson",
+        "secondary_fr": [
+          "pleurs du bébé",
+          "apaiser les pleurs",
+          "calmer un nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "تقنيات التهدئة الفعالة",
+        "primary_fr": "techniques pour apaiser bébé",
+        "secondary_fr": [
+          "pleurs du bébé",
+          "apaiser les pleurs",
+          "calmer un nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "متى يجب استشارة الطبيب؟",
+        "primary_fr": "quand consulter pour les pleurs du bébé",
+        "secondary_fr": [
+          "pleurs du bébé",
+          "apaiser les pleurs",
+          "calmer un nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/growth.html": [
+      {
+        "heading_ar": "أهمية متابعة نمو الطفل",
+        "primary_fr": "suivi de la croissance du bébé",
+        "secondary_fr": [
+          "croissance du bébé",
+          "courbe de croissance bébé",
+          "poids et taille du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "حاسبة النمو والتطور",
+        "primary_fr": "calculateur de croissance bébé",
+        "secondary_fr": [
+          "croissance du bébé",
+          "courbe de croissance bébé",
+          "poids et taille du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "مخططات النمو المرجعية",
+        "primary_fr": "courbes de croissance OMS",
+        "secondary_fr": [
+          "croissance du bébé",
+          "courbe de croissance bébé",
+          "poids et taille du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "مراحل النمو والتطور حسب العمر",
+        "primary_fr": "étapes du développement du bébé",
+        "secondary_fr": [
+          "croissance du bébé",
+          "courbe de croissance bébé",
+          "poids et taille du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "كيف نقرأ مؤشرات النمو بأمان؟",
+        "primary_fr": "interpréter les mesures de croissance",
+        "secondary_fr": [
+          "croissance du bébé",
+          "courbe de croissance bébé",
+          "poids et taille du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/vaccine.html": [
+      {
+        "heading_ar": "أهمية التطعيمات",
+        "primary_fr": "importance de la vaccination infantile",
+        "secondary_fr": [
+          "vaccination bébé",
+          "calendrier vaccinal Algérie",
+          "vaccins du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "رزنامة تلقيح طفلك",
+        "primary_fr": "calendrier vaccinal bébé Algérie",
+        "secondary_fr": [
+          "vaccination bébé",
+          "calendrier vaccinal Algérie",
+          "vaccins du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "كيفية قراءة الرزنامة",
+        "primary_fr": "lire le calendrier de vaccination",
+        "secondary_fr": [
+          "vaccination bébé",
+          "calendrier vaccinal Algérie",
+          "vaccins du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "قبل التطعيم",
+        "primary_fr": "préparer le bébé à la vaccination",
+        "secondary_fr": [
+          "vaccination bébé",
+          "calendrier vaccinal Algérie",
+          "vaccins du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "بعد التطعيم",
+        "primary_fr": "soins après la vaccination",
+        "secondary_fr": [
+          "vaccination bébé",
+          "calendrier vaccinal Algérie",
+          "vaccins du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/bath.html": [
+      {
+        "heading_ar": "قبل الاستحمام",
+        "primary_fr": "préparer le bain de bébé",
+        "secondary_fr": [
+          "bain du bébé",
+          "hygiène du nourrisson",
+          "sécurité du bain"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "أثناء الاستحمام",
+        "primary_fr": "sécurité pendant le bain",
+        "secondary_fr": [
+          "bain du bébé",
+          "hygiène du nourrisson",
+          "sécurité du bain"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "بعد الاستحمام",
+        "primary_fr": "soins après le bain du nourrisson",
+        "secondary_fr": [
+          "bain du bébé",
+          "hygiène du nourrisson",
+          "sécurité du bain"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/diapers.html": [
+      {
+        "heading_ar": "عناية عند كل تغيير",
+        "primary_fr": "soins à chaque change bébé",
+        "secondary_fr": [
+          "change bébé",
+          "soins du siège",
+          "érythème fessier"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "تجنبي المهيجات",
+        "primary_fr": "prévenir l'irritation du siège",
+        "secondary_fr": [
+          "change bébé",
+          "soins du siège",
+          "érythème fessier"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "متى تطلبين تقييمًا؟",
+        "primary_fr": "quand consulter pour un érythème fessier",
+        "secondary_fr": [
+          "change bébé",
+          "soins du siège",
+          "érythème fessier"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/digestive.html": [
+      {
+        "heading_ar": "مغص الرضيع",
+        "primary_fr": "coliques du nourrisson",
+        "secondary_fr": [
+          "digestion du nourrisson",
+          "coliques bébé",
+          "constipation du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "الغازات عند الرضع",
+        "primary_fr": "gaz chez le bébé",
+        "secondary_fr": [
+          "digestion du nourrisson",
+          "coliques bébé",
+          "constipation du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "الإمساك عند الرضع",
+        "primary_fr": "constipation du nourrisson",
+        "secondary_fr": [
+          "digestion du nourrisson",
+          "coliques bébé",
+          "constipation du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/diseases.html": [
+      {
+        "heading_ar": "الحمى عند الرضع",
+        "primary_fr": "fièvre chez le nourrisson",
+        "secondary_fr": [
+          "santé du nourrisson",
+          "symptômes chez le bébé",
+          "signes d'alerte bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "نزلات البرد عند الرضع",
+        "primary_fr": "rhume du bébé",
+        "secondary_fr": [
+          "santé du nourrisson",
+          "symptômes chez le bébé",
+          "signes d'alerte bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "الكحة عند الرضع",
+        "primary_fr": "toux chez le nourrisson",
+        "secondary_fr": [
+          "santé du nourrisson",
+          "symptômes chez le bébé",
+          "signes d'alerte bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "الإسهال عند الرضع",
+        "primary_fr": "diarrhée du bébé",
+        "secondary_fr": [
+          "santé du nourrisson",
+          "symptômes chez le bébé",
+          "signes d'alerte bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "متى تزورين الطبيب؟",
+        "primary_fr": "quand consulter pour un bébé malade",
+        "secondary_fr": [
+          "santé du nourrisson",
+          "symptômes chez le bébé",
+          "signes d'alerte bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/tips.html": [
+      {
+        "heading_ar": "نصائح السلامة للرضع",
+        "primary_fr": "conseils de sécurité pour bébé",
+        "secondary_fr": [
+          "conseils pour parents",
+          "soins quotidiens bébé",
+          "sécurité du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "نصائح التغذية للرضع",
+        "primary_fr": "conseils d'alimentation du nourrisson",
+        "secondary_fr": [
+          "conseils pour parents",
+          "soins quotidiens bébé",
+          "sécurité du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "نصائح النوم للرضع",
+        "primary_fr": "conseils de sommeil bébé",
+        "secondary_fr": [
+          "conseils pour parents",
+          "soins quotidiens bébé",
+          "sécurité du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "نصائح سريعة للطوارئ",
+        "primary_fr": "signes d'urgence chez le bébé",
+        "secondary_fr": [
+          "conseils pour parents",
+          "soins quotidiens bébé",
+          "sécurité du nourrisson"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/tools.html": [
+      {
+        "heading_ar": "متابعة النمو",
+        "primary_fr": "suivi de la croissance bébé",
+        "secondary_fr": [
+          "soins du bébé",
+          "hygiène du nourrisson",
+          "bien-être du bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "التحقق من التلقيح",
+        "primary_fr": "vérification du calendrier vaccinal",
+        "secondary_fr": [
+          "soins du bébé",
+          "hygiène du nourrisson",
+          "bien-être du bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "مولد الروتين",
+        "primary_fr": "organiser la routine de bébé",
+        "secondary_fr": [
+          "soins du bébé",
+          "hygiène du nourrisson",
+          "bien-être du bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "فهم البكاء",
+        "primary_fr": "comprendre les pleurs bébé",
+        "secondary_fr": [
+          "soins du bébé",
+          "hygiène du nourrisson",
+          "bien-être du bébé"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ],
+    "pages/tools/routine.html": [
+      {
+        "heading_ar": "إعداد الروتين",
+        "primary_fr": "créer une routine pour bébé",
+        "secondary_fr": [
+          "sommeil du bébé",
+          "sommeil sécurisé bébé",
+          "coucher bébé sur le dos"
+        ],
+        "list_items": "inherit_parent_section"
+      },
+      {
+        "heading_ar": "سيظهر الروتين هنا",
+        "primary_fr": "planning quotidien du nourrisson",
+        "secondary_fr": [
+          "sommeil du bébé",
+          "sommeil sécurisé bébé",
+          "coucher bébé sur le dos"
+        ],
+        "list_items": "inherit_parent_section"
+      }
+    ]
+  },
+  "articles": {
+    "pages/articles/safe-sleep.html": {
+      "primary_ar": "النوم الآمن: تجهيز سرير الرضيع",
+      "primary_fr": "sommeil sécurisé bébé",
+      "secondary_fr": [
+        "sommeil sécurisé bébé",
+        "lit de bébé sécurisé",
+        "coucher bébé sur le dos"
+      ],
+      "sections": [
+        {
+          "id": "position",
+          "heading_ar": "وضعية النوم",
+          "primary_fr": "position de sommeil bébé",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "bed",
+          "heading_ar": "جهّزي السرير",
+          "primary_fr": "préparer un lit sécurisé pour bébé",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "room",
+          "heading_ar": "نفس الغرفة، ومساحة نوم مستقلة",
+          "primary_fr": "partage de chambre bébé",
+          "list_items": "inherit_parent_section"
+        }
+      ]
+    },
+    "pages/articles/first-foods.html": {
+      "primary_ar": "بداية الطعام التكميلي: متى وكيف نبدأ؟",
+      "primary_fr": "premiers aliments bébé",
+      "secondary_fr": [
+        "premiers aliments bébé",
+        "diversification alimentaire à 6 mois",
+        "sécurité alimentaire bébé"
+      ],
+      "sections": [
+        {
+          "id": "ready",
+          "heading_ar": "راقبي الاستعداد",
+          "primary_fr": "signes de préparation à la diversification",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "start",
+          "heading_ar": "اجعلي البداية مرنة",
+          "primary_fr": "débuter les repas de bébé",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "safety",
+          "heading_ar": "الأمان أثناء الوجبة",
+          "primary_fr": "sécurité alimentaire bébé",
+          "list_items": "inherit_parent_section"
+        }
+      ]
+    },
+    "pages/articles/safe-bath.html": {
+      "primary_ar": "استحمام الرضيع: التحضير والمراقبة",
+      "primary_fr": "donner le bain à bébé",
+      "secondary_fr": [
+        "donner le bain à bébé",
+        "toilette du nouveau-né",
+        "sécurité du bain bébé"
+      ],
+      "sections": [
+        {
+          "id": "prepare",
+          "heading_ar": "قبل الاستحمام",
+          "primary_fr": "préparer le bain du bébé",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "hold",
+          "heading_ar": "أثناء الاستحمام",
+          "primary_fr": "tenir bébé en sécurité pendant le bain",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "finish",
+          "heading_ar": "بعد الاستحمام",
+          "primary_fr": "soins après le bain",
+          "list_items": "inherit_parent_section"
+        }
+      ]
+    },
+    "pages/articles/diaper-care.html": {
+      "primary_ar": "منطقة الحفاض: عناية لطيفة ومتى نطلب المساعدة",
+      "primary_fr": "soins du change bébé",
+      "secondary_fr": [
+        "soins du change bébé",
+        "prévenir l'érythème fessier",
+        "hygiène du siège bébé"
+      ],
+      "sections": [
+        {
+          "id": "change",
+          "heading_ar": "عناية عند كل تغيير",
+          "primary_fr": "changer la couche de bébé",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "avoid",
+          "heading_ar": "تجنبي المهيجات",
+          "primary_fr": "prévenir l'érythème fessier",
+          "list_items": "inherit_parent_section"
+        }
+      ]
+    },
+    "pages/articles/soothing-crying.html": {
+      "primary_ar": "تهدئة البكاء: خطوات هادئة وحدود الأمان",
+      "primary_fr": "calmer les pleurs du bébé",
+      "secondary_fr": [
+        "calmer les pleurs du bébé",
+        "apaiser un nourrisson",
+        "pleurs inconsolables bébé"
+      ],
+      "sections": [
+        {
+          "id": "comfort",
+          "heading_ar": "ابدئي بالتواصل الهادئ",
+          "primary_fr": "apaiser les pleurs du bébé",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "support",
+          "heading_ar": "احمي نفسك وطفلك عند الإرهاق",
+          "primary_fr": "soutien des parents épuisés",
+          "list_items": "inherit_parent_section"
+        },
+        {
+          "id": "record",
+          "heading_ar": "دوّني ما يساعد المختص",
+          "primary_fr": "suivi des pleurs du nourrisson",
+          "list_items": "inherit_parent_section"
+        }
+      ]
+    }
+  },
+  "list_items": {
+    "matching": "exact_visible_text_within_parent_section",
+    "keyword_inheritance": "Each list item inherits the French intent of its closest meaningful section; do not create standalone keyword text for short bullets, navigation items, source citations, or generic UI labels.",
+    "stable_anchor_policy": "Use an existing id when available. Do not add ids solely for SEO; add ids only when needed for a real internal link or data relationship."
+  },
+  "editorial_rules": [
+    "One distinct search intent per indexable page.",
+    "Use French phrases naturally in visible Arabic explanations only when they improve clarity for Algerian readers.",
+    "Do not translate or alter medical advice, vaccine schedules, doses, symptoms, or treatment claims as part of keyword optimization.",
+    "Do not add hidden text or keyword stuffing.",
+    "Keep noindex utility, search, legal and policy pages out of aggressive keyword targeting where search intent is not useful.",
+    "Validate each target against current visible page content before applying it."
+  ]
+}
