@@ -809,11 +809,6 @@
     ],
     "pages/tools.html": [
       {
-        "heading_ar": "الأدوات التفاعلية",
-        "primary_fr": "outils pratiques pour les parents",
-        "list_items": "inherit_parent_section"
-      },
-      {
         "heading_ar": "ابحثي عن الأداة المناسبة",
         "primary_fr": "trouver un outil de suivi bébé",
         "list_items": "inherit_parent_section"
