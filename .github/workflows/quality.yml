@@ -42,6 +42,8 @@ jobs:
         run: node scripts/test_tools.cjs
       - name: Verify SEO and PWA metadata
         run: python scripts/check_seo_pwa.py
+      - name: Inventory multilingual SEO coverage
+        run: python scripts/audit_multilingual_seo.py > /tmp/ri3aya-multilingual-seo-audit.json
       - name: Check all internal links and fragments
         run: python scripts/check_internal_links.py
       - name: Verify CSS and unified shared components
