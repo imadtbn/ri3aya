@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /content/medical/
-Disallow: /search/index.json
+Disallow: /ri3aya/content/medical/
+Disallow: /ri3aya/search/index.json
 Sitemap: https://imadtbn.github.io/ri3aya/sitemap.xml
