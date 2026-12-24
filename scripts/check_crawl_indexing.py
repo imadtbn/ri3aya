@@ -43,6 +43,11 @@ sitemaps = [line.split(":", 1)[1].strip() for line in lines if line.lower().star
 if sitemaps != [BASE + "sitemap.xml"]:
     ERRORS.append(f"robots.txt: expected one sitemap directive, found {sitemaps!r}")
 rules = [line.split(":", 1)[1].strip() for line in lines if line.lower().startswith("disallow:") and line.split(":", 1)[1].strip()]
+# These sensitive resources live below the GitHub Pages project base path.
+protected_paths = ("/ri3aya/content/medical/", "/ri3aya/search/index.json")
+for protected_path in protected_paths:
+    if not any(protected_path.startswith(rule.rstrip("$")) for rule in rules):
+        ERRORS.append(f"robots.txt: protected resource is not covered by a Disallow rule: {protected_path}")
 for path in PAGES:
     url_path = urlsplit(canonical_url(path)).path
     for rule in rules:
